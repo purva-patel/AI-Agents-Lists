@@ -9,6 +9,7 @@ Enhance your research, data gathering, and in-depth analysis with these AI tools
 
 - **[Perplexity AI](https://www.perplexity.ai/)** - A powerful AI search engine offering well-cited answers to complex queries, making it an excellent research assistant.
 - **[NotebookLM](https://ai.google/notebooklm/)** - Google's AI-powered research notebook that helps organize and generate insights from information.
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
