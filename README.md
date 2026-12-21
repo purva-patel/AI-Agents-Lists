@@ -28,6 +28,7 @@ Integrate AI into your projects or build AI-powered applications with these plat
 
 - **[Replit](https://replit.com/)** - A collaborative online IDE supporting AI-assisted coding, making development easier and more efficient.
 - **[Lovable](https://www.lovable.ai/)** - AI-driven development tools that enhance application building and user experience design.
+- **[Seele AI](https://www.seeles.ai/)** - Build a playable 2D or 3D game from a description, adjust the level in chat, and share a web build.
 - **[Hugging Face](https://huggingface.co/)** - A platform for open-source AI models and datasets, widely used for NLP and machine learning applications.
 
 ---
